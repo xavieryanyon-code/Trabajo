@@ -2,12 +2,6 @@ import streamlit as st
 
 st.title ("🧮 Resolución de ecuaciones de primer grado")
 
-# ===========================================
-# Programa para resolver ecuaciones de primer grado
-# Autor: [Tu nombre o usuario de GitHub]
-# Descripción: Resuelve ecuaciones del tipo ax + b = 0
-# ===========================================
-
 def resolver_ecuacion(a: float, b: float) -> str:
     """
     Resuelve una ecuación de primer grado de la forma: ax + b = 0
